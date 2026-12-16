@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The Hamming code is itself perfect here and is not the witness.",
+      "clause": "code",
+      "conclusion": "Such a perfect code exists at this length.",
+      "definitions": "Perfection at radius one in the sense of the shared predicate.",
+      "dependencies": "Uses finite sets of binary words of that length.",
+      "hypotheses": "No structure is assumed of the witness.",
+      "nonvacuity": "Perfect codes of length fifteen exist in abundance.",
+      "quantifiers": "Existential over codes at binary length fifteen.",
+      "scope_and_credit": "The printed sentence speaks of perfect one-error-correcting codes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Addition on the two-element alphabet is modulo two.",
+      "clause": "linear",
+      "conclusion": "The witness is inequivalent to every such code.",
+      "definitions": "Over two symbols that is exactly a linear code.",
+      "dependencies": "Uses the additive structure of the alphabet.",
+      "hypotheses": "Only those two closure conditions are imposed.",
+      "nonvacuity": "Hamming codes satisfy both closure conditions.",
+      "quantifiers": "Universal over codes containing zero and closed under addition.",
+      "scope_and_credit": "The printed sentence says not isomorphic to the Hamming codes, which are linear.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equivalence to a translate of a linear code is also excluded.",
+      "clause": "distinct",
+      "conclusion": "No distance-preserving permutation carries one onto the other.",
+      "definitions": "Inequivalence is the negation of the relation in the same file.",
+      "dependencies": "Uses negation and the equivalence relation.",
+      "hypotheses": "The compared code is linear and perfection of it is not assumed.",
+      "nonvacuity": "The classification exhibits many inequivalent classes.",
+      "quantifiers": "A negated existential over equivalences.",
+      "scope_and_credit": "The printed sentence says not isomorphic.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Coordinate permutations and translations are such maps.",
+      "clause": "metric",
+      "conclusion": "This fixes the notion of isomorphism used here.",
+      "definitions": "The permutation preserves the Hamming distance of every pair.",
+      "dependencies": "Uses the Hamming distance of the pinned Mathlib.",
+      "hypotheses": "Distance preservation is required on the whole word space.",
+      "nonvacuity": "The identity permutation is one of them.",
+      "quantifiers": "Universal over pairs of words in the equivalence.",
+      "scope_and_credit": "Isomorphism of codes in the literature preserves distances.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cc1461a7ad20f7f669c8e73fac4f332ac878dc32d6d1c76d02913bcdf60fe3c9",
+  "repository": "lean4human/L4H-20261216-110758-B9E1-NonlinearBinaryPerfectCodeOfLengthFifteen",
+  "reviewer_operation": "site-review-0D-XTKMcrRm5PoxsGQgoV9fZJYrO7DLEkTyI3UmSy1Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed sentence says that recent work found a large number of perfect one-error-correcting codes not isomorphic to the Hamming codes, without giving a count. The target registers one concrete witness at binary length fifteen that is inequivalent to every linear code, which is stronger per code than the printed inequivalence, and the row records the known classification in its credit and in its scope.",
+  "source_digest": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd",
+  "target_id": "proposition"
+}
