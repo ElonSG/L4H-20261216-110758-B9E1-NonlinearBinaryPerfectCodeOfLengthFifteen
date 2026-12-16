@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "27efcabc4c8045c82760900bc93d19fe714f14eaa43a8b5a4dd42a790691861b",
-      "source": {
-        "revision": "eb53d814c778479f449cbf98f9cda4e55636e604",
-        "path": "README.md",
-        "sha256": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd",
-        "authors": [
-          "Patric R. J. Östergård",
-          "Olli Pottonen"
-        ],
-        "locator": "Open Problem Garden, node 37196, Discussion, nonlinear examples",
-        "prior_credit": "The Garden mentions non-Hamming examples without giving a count. Östergård and Pottonen classify the length-fifteen codes."
-      },
       "reading": {
         "en": {
           "statement": "There is a binary perfect radius-one code of length $15$ that is not Hamming-isometric to any binary linear code.",
@@ -36,7 +23,44 @@
           "title": "与任意线性码都不等价的二元完美码",
           "value": "即使允许等距变换，单重纠错完美码也未必能化为线性码。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A translate of a linear code is still isometric to that code.",
+        "correspondence": {
+          "conclusion": "Perfection at radius one does not force linearity even up to isometry.",
+          "correspondence": "This is one concrete witness to the qualitative assertion. The classification has 5983 equivalence classes. A linear perfect code at this length has dimension eleven. The fifteen columns of a rank-four check matrix are distinct and nonzero, so all nonzero columns occur. Such codes comprise a single equivalence class. Binary addition on Fin 2 is modulo two. Closure under addition and containing zero characterize binary subspaces.",
+          "definitions": "Word37196 is a function space on n coordinates. Finset membership allows arbitrary codes. The unique-existence quantifier tests one covering center for each received word.",
+          "hypotheses": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+          "reviewer": "site-review-0D-XTKMcrRm5PoxsGQgoV9fZJYrO7DLEkTyI3UmSy1Y",
+          "scope": "This is one concrete witness to the qualitative assertion. The classification has 5983 equivalence classes. A linear perfect code at this length has dimension eleven. The fifteen columns of a rank-four check matrix are distinct and nonzero, so all nonzero columns occur. Such codes comprise a single equivalence class. Binary addition on Fin 2 is modulo two. Closure under addition and containing zero characterize binary subspaces.",
+          "source_statement": "There is a binary perfect radius-one code of length $15$ that is not Hamming-isometric to any binary linear code."
+        },
+        "dependencies": "Mathlib Hamming distance, finite types and finite sets.",
+        "domains": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+        "evidence": {
+          "audit_sha256": "9cfd81f1f9022a2095cdd13bfed1224f44c2c9cdbb5c07b4581a1f87eb541d22",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cc1461a7ad20f7f669c8e73fac4f332ac878dc32d6d1c76d02913bcdf60fe3c9"
+        },
+        "nonvacuity": "A binary Hamming code exists at length fifteen. The target requires another equivalence class.",
+        "preparer": "site-publication-eb53d814c778479f449cbf98f9cda4e55636e604",
+        "reviewer": "site-review-0D-XTKMcrRm5PoxsGQgoV9fZJYrO7DLEkTyI3UmSy1Y",
+        "source_sha256": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd",
+        "target_digest": "27efcabc4c8045c82760900bc93d19fe714f14eaa43a8b5a4dd42a790691861b"
+      },
+      "source": {
+        "authors": [
+          "Patric R. J. Östergård",
+          "Olli Pottonen"
+        ],
+        "locator": "Open Problem Garden, node 37196, Discussion, nonlinear examples",
+        "path": "README.md",
+        "prior_credit": "The Garden mentions non-Hamming examples without giving a count. Östergård and Pottonen classify the length-fifteen codes.",
+        "revision": "eb53d814c778479f449cbf98f9cda4e55636e604",
+        "sha256": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd"
+      },
+      "state": "ready",
+      "target_digest": "27efcabc4c8045c82760900bc93d19fe714f14eaa43a8b5a4dd42a790691861b"
     }
   }
 }
