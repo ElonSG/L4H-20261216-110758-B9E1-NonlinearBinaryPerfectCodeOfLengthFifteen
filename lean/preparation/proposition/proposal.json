@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "perfect 1-error correcting codes",
+      "id": "code",
+      "lean_fragment": "∃ C : Code37196 2 15, perfect37196 1 C",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Hamming codes",
+      "id": "linear",
+      "lean_fragment": "∀ x ∈ D, ∀ y ∈ D, x + y ∈ D",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "not isomorphic",
+      "id": "distinct",
+      "lean_fragment": "¬ same37196 C D",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "isomorphic",
+      "id": "metric",
+      "lean_fragment": "hammingDist (f x) (f y) = hammingDist x y",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-eb53d814c778479f449cbf98f9cda4e55636e604",
+  "reading": {
+    "en": {
+      "contribution": "Perfection at radius one does not force linearity even up to isometry.",
+      "credit": "The Garden mentions non-Hamming examples without giving a count. Östergård and Pottonen classify the length-fifteen codes.",
+      "motivation": "The nonlinear examples explain why a search restricted to linear codes could miss perfect partitions.",
+      "statement": "There is a binary perfect radius-one code of length $15$ that is not Hamming-isometric to any binary linear code.",
+      "title": "A perfect binary code inequivalent to any linear code"
+    },
+    "zh": {
+      "contribution": "即使允许等距变换，单重纠错完美码也未必能化为线性码。",
+      "credit": "题库提到与汉明码不等价的例子，未给数量。Östergård 和 Pottonen 分类了长度十五的码。",
+      "motivation": "非线性例子说明仅检索线性码可能漏掉完美划分。",
+      "statement": "存在一个长度为 $15$ 的二元完美单重纠错码，与任何二元线性码都不汉明等距。",
+      "title": "与任意线性码都不等价的二元完美码"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110758-B9E1-NonlinearBinaryPerfectCodeOfLengthFifteen",
+  "review_scope": {
+    "boundary_cases": "A translate of a linear code is still isometric to that code.",
+    "correspondence": {
+      "conclusion": "Perfection at radius one does not force linearity even up to isometry.",
+      "correspondence": "This is one concrete witness to the qualitative assertion. The classification has 5983 equivalence classes. A linear perfect code at this length has dimension eleven. The fifteen columns of a rank-four check matrix are distinct and nonzero, so all nonzero columns occur. Such codes comprise a single equivalence class. Binary addition on Fin 2 is modulo two. Closure under addition and containing zero characterize binary subspaces.",
+      "definitions": "Word37196 is a function space on n coordinates. Finset membership allows arbitrary codes. The unique-existence quantifier tests one covering center for each received word.",
+      "hypotheses": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+      "reviewer": "site-review-0D-XTKMcrRm5PoxsGQgoV9fZJYrO7DLEkTyI3UmSy1Y",
+      "scope": "This is one concrete witness to the qualitative assertion. The classification has 5983 equivalence classes. A linear perfect code at this length has dimension eleven. The fifteen columns of a rank-four check matrix are distinct and nonzero, so all nonzero columns occur. Such codes comprise a single equivalence class. Binary addition on Fin 2 is modulo two. Closure under addition and containing zero characterize binary subspaces.",
+      "source_statement": "There is a binary perfect radius-one code of length $15$ that is not Hamming-isometric to any binary linear code."
+    },
+    "dependencies": "Mathlib Hamming distance, finite types and finite sets.",
+    "domains": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Equivalence uses isometries of the whole word space.",
+    "nonvacuity": "A binary Hamming code exists at length fifteen. The target requires another equivalence class.",
+    "preparer": "site-publication-eb53d814c778479f449cbf98f9cda4e55636e604",
+    "reviewer": "site-review-0D-XTKMcrRm5PoxsGQgoV9fZJYrO7DLEkTyI3UmSy1Y",
+    "source_sha256": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd",
+    "target_digest": "27efcabc4c8045c82760900bc93d19fe714f14eaa43a8b5a4dd42a790691861b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Patric R. J. Östergård",
+      "Olli Pottonen"
+    ],
+    "locator": "Open Problem Garden, node 37196, Discussion, nonlinear examples",
+    "path": "README.md",
+    "prior_credit": "The Garden mentions non-Hamming examples without giving a count. Östergård and Pottonen classify the length-fifteen codes.",
+    "revision": "eb53d814c778479f449cbf98f9cda4e55636e604",
+    "sha256": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd"
+  },
+  "source_digest": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd",
+  "sources": {
+    "README.md": {
+      "sha256": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.InformationTheory.Hamming\n\nabbrev Word37196 (q n : ℕ) := Fin n → Fin q\nabbrev Code37196 (q n : ℕ) := Finset (Word37196 q n)\n\ndef perfect37196 {q n : ℕ} (t : ℕ) (C : Code37196 q n) : Prop :=\n  ∀ y, ∃! c, c ∈ C ∧ hammingDist y c ≤ t\n\ndef nontrivial37196 {q n : ℕ} (C : Code37196 q n) : Prop :=\n  2 < C.card ∧ C.card < q ^ n\n\ndef same37196 {q n : ℕ} (A B : Code37196 q n) : Prop :=\n  ∃ f : Word37196 q n ≃ Word37196 q n,\n    (∀ x y, hammingDist (f x) (f y) = hammingDist x y) ∧\n    ∀ x, x ∈ A ↔ f x ∈ B\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : Code37196 2 15, perfect37196 1 C ∧\n    ∀ D : Code37196 2 15, (0 : Word37196 2 15) ∈ D →\n      (∀ x ∈ D, ∀ y ∈ D, x + y ∈ D) → ¬ same37196 C D",
+    "state": "preparing",
+    "target_digest": "27efcabc4c8045c82760900bc93d19fe714f14eaa43a8b5a4dd42a790691861b"
+  },
+  "target_id": "proposition"
+}
