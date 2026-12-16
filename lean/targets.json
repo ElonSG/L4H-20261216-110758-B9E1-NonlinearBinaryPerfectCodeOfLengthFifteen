@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110758-B9E1-NonlinearBinaryPerfectCodeOfLengthFifteen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "27efcabc4c8045c82760900bc93d19fe714f14eaa43a8b5a4dd42a790691861b",
+      "source": {
+        "revision": "eb53d814c778479f449cbf98f9cda4e55636e604",
+        "path": "README.md",
+        "sha256": "d83f40003d8f5d49b102851ae3e5e4b696626690c8b04b785afabe995d459acd",
+        "authors": [
+          "Patric R. J. Östergård",
+          "Olli Pottonen"
+        ],
+        "locator": "Open Problem Garden, node 37196, Discussion, nonlinear examples",
+        "prior_credit": "The Garden mentions non-Hamming examples without giving a count. Östergård and Pottonen classify the length-fifteen codes."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a binary perfect radius-one code of length $15$ that is not Hamming-isometric to any binary linear code.",
+          "title": "A perfect binary code inequivalent to any linear code",
+          "value": "Perfection at radius one does not force linearity even up to isometry."
+        },
+        "zh": {
+          "statement": "存在一个长度为 $15$ 的二元完美单重纠错码，与任何二元线性码都不汉明等距。",
+          "title": "与任意线性码都不等价的二元完美码",
+          "value": "即使允许等距变换，单重纠错完美码也未必能化为线性码。"
+        }
+      }
+    }
+  }
 }
